@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Prices</title>
+    <style>
+        body {
+            background: #000;
+            color: #fff;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 24px;
+        }
+        .container {
+            max-width: 980px;
+            margin: 0 auto;
+        }
+        h1 {
+            color: #FFD700;
+            margin: 6px 0 12px 0;
+            font-size: 34px;
+            text-shadow: 0 0 10px rgba(255,215,0,0.25);
+        }
+        p.lead {
+            color:#bbb;
+            margin:0 0 18px 0;
+            font-size:14px;
+        }
+        table {
+            width:100%;
+            margin: 10px 0 18px;
+            border-collapse: collapse;
+            font-size:15px;
+            background: rgba(34,34,34,0.9);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.6);
+            border-radius:6px;
+            overflow:hidden;
+        }
+        thead th {
+            background: #1b1b1b;
+            color: #33ff66;
+            padding:12px 10px;
+            font-size:16px;
+            text-align:left;
+            border-bottom:1px solid rgba(255,255,255,0.04);
+        }
+        tbody td {
+            padding:10px;
+            color:#ddd;
+            border-bottom:1px solid rgba(255,255,255,0.03);
+        }
+        tbody tr:nth-child(odd) { background:#0f0f0f; }
+        tbody tr:nth-child(even){ background:#141414; }
+        .price { color: #ff9a1a; font-weight:700; width:80px; }
+        .rank { color:#33ff66; font-weight:700; }
+        .desc { color:#cccccc; }
+        .rank:before { content: "★ "; color: gold; }
+        .note {
+            color:#aaaaaa;
+            font-size:13px;
+            margin-top:8px;
+        }
+        a.url-link {
+            display:block;
+            margin-top:12px;
+            color:#33aaff;
+            font-size:14px;
+            text-decoration:none;
+        }
+        a.url-link:hover {
+            text-decoration:underline;
+            color:#66ccff;
+        }
+        /* subtle hover effect (works in modern browsers) */
+        tbody tr:hover { background: rgba(255,255,255,0.02); transform: translateY(-1px); }
+        /* make sure it looks ok on narrow MOTD windows */
+        @media (max-width:700px){
+            h1 { font-size:24px; }
+            thead th, tbody td { font-size:12px; padding:6px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>★ Admin Prices ★</h1>
+        <p class="lead">Payments: PayPal / Crypto / Bank transfer — contact staff for details</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width:90px">Price</th>
+                    <th style="width:240px">Rank</th>
+                    <th>Description</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="price">0&euro;</td>
+                    <td class="rank">Test Admin</td>
+                    <td class="desc">→ Apply on Discord when applications are open.</td>
+                </tr>
+                <tr>
+                    <td class="price">10&euro;</td>
+                    <td class="rank">Helper Admin</td>
+                    <td class="desc">→ /guns, /revive, /ban, /tp, amx_kick, zombie class, move blocks after time.</td>
+                </tr>
+                <tr>
+                    <td class="price">20&euro;</td>
+                    <td class="rank">Veteran Admin</td>
+                    <td class="desc">→ /swap, /guns, /revive, /ban, amx_kick, amx_ban, build after time, move locked blocks, /spec, /tp.</td>
+                </tr>
+                <tr>
+                    <td class="price">40&euro;</td>
+                    <td class="rank">Head Admin</td>
+                    <td class="desc">→ Full access to almost all commands (90%).</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p class="note">Tip: Use this page's URL as your MOTD URL in AMX Mod X.</p>
+        <a class="url-link" href="https://aldinmc06-blip.github.io/cs16-motd/price_menu.html" target="_blank">
+            https://aldinmc06-blip.github.io/cs16-motd/price_menu.html
+        </a>
+    </div>
+</body>
+</html>
